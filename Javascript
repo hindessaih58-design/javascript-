@@ -1,0 +1,83 @@
+let nombre1= prompt("Entrer le premiere nombre :")
+let nombre2= prompt("Entrer le deuxiéme nombre :")
+
+nombre1 = parsefloat(nombre1);
+nombre2 = parsefloat(nombre2);
+
+if (isNaN(nombre1)|| isNaN (nombre2))   {
+    console.log("Erreur : veuillez entre des nombres valides.");
+ } else {
+    let somme = nombre1 + nombr2;
+    let difference =nombre1 -nombr2;
+    let produit = nombre1 * nombre2;
+    
+    if (nombre2 !== 0) {
+      let quotient =nombre1 / nombre2 ;
+      console.log("Somme:" +somme) ; 
+      console.log("Difference:" +difference) ;
+      console.log("Produit:" +produit) ;
+      console.log("Quotient:" +quotient) ;
+       
+    } else { 
+        console.log(" Erreur : division par zéro impossible.")
+   }
+ }
+ 
+
+ // Générer un nombre aléatoire entre 1 et 10
+let nombreSecret = Math.floor(Math.random() * 10) + 1;
+
+let proposition;
+let tentatives = 0;
+
+while (proposition !== nombreSecret) {
+    proposition = Number(prompt("Devinez un nombre entre 1 et 10 :"));
+    tentatives++;
+
+    if (proposition > nombreSecret) {
+        console.log("Le nombre est plus petit");
+    } 
+    else if (proposition < nombreSecret) {
+        console.log("Le nombre est plus grand");
+    } 
+    else {
+        console.log("Bravo ! Vous avez trouvé le nombre");
+        console.log("Score :", tentatives);
+    }
+}
+
+// Tableau des questions et réponses
+let QUESTIONS = [
+    ["Quelle est la capitale de la France ?", "Paris"],
+    ["Combien font 2 + 2 ?", "4"],
+    ["Quelle est la couleur du ciel ?", "bleu"]
+];
+
+function lancerQuiz() {
+    let score = 0;
+
+    for (let i = 0; i < QUESTIONS.length; i++) {
+
+        let question = QUESTIONS[i][0];
+        let reponseCorrecte = QUESTIONS[i][1];
+
+        let reponseUtilisateur = prompt(question);
+
+        if (reponseUtilisateur === reponseCorrecte) {
+            console.log("Réponse juste");
+            score++;
+        } else {
+            console.log("Réponse fausse");
+        }
+    }
+
+    console.log(
+        "Vous avez répondu correctement à " +
+        score +
+        " questions sur " +
+        QUESTIONS.length
+    );
+}
+
+// Lancer le quiz
+lancerQuiz();
