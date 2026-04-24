@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <Title>TP5 EXERCICE 1</Title>
+</head>
+<body>
+    <h2>Quiz ineteractif</h2>
+    <!---- Bouton pour démarrer le quiz--->
+    <button onclick="lancerQuiz()">Démarrer le Quiz</button>
+   <script src="Exercice1-TP5.js"></script>
+</body>
+</html>
